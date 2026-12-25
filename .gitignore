@@ -1,0 +1,9 @@
+# header-prorate-sql (kettle-nomad) local ignores
+*.db
+*.sqlite
+*.bak
+.DS_Store
+*.swo
+.cache/
+.direnv/
+build/
