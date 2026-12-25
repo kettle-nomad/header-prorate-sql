@@ -1,0 +1,1 @@
+Queries JSONL email header billing events in DuckDB SQL to compute daily proration ledger rows formatted as key=value pairs for quiet CLI runs.
